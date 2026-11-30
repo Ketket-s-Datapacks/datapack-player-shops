@@ -13,6 +13,13 @@
     },
     {
       "components": {
+        "minecraft:item_model": "minecraft:player_head",
+        "minecraft:entity_data": {
+          "id": "minecraft:item_frame",
+          "Tags": [
+            "ps.frame_pending"
+          ]
+        },
         "minecraft:profile": {
           "id": [
             1431137794,
@@ -31,7 +38,7 @@
       "type": "set_components"
     },
     {
-      "tag": "{shopcase:1b}",
+      "tag": "{shopcase:1b,playershop:1b}",
       "type": "set_custom_data"
     }
   ]

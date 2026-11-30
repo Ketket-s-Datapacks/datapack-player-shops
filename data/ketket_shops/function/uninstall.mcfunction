@@ -1,3 +1,4 @@
+scoreboard objectives remove ps.frame_place
 kill @e[tag=playershop]
 tag @a remove menuopener 
 tag @a remove customer 
@@ -26,7 +27,5 @@ scoreboard objectives remove wool_dye
 scoreboard objectives remove shop_page
 scoreboard objectives remove Sneaking_ps 
 scoreboard objectives remove math.division
-scoreboard objectives remove isPlaced 
-scoreboard objectives remove .isPlaced
 
 tellraw @a ["","[",{"text":"Player Shop","color":"red"},"]"," Ketket's Player Shops succesfully uninstalled. You can disable it."]
