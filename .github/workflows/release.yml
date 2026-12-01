@@ -10,6 +10,8 @@ permissions:
 
 jobs:
   publish:
-    uses: Ketket-s-Datapacks/.github/.github/workflows/datapack-release-reusable.yml@main
+    uses: Ketket-s-Datapacks/.github/.github/workflows/datapack-release-v2.yml@4076fa696c6b6e579253d17ac28c517eccf9acc8
+    with:
+      zip_prefix: playershops
     secrets:
       MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
