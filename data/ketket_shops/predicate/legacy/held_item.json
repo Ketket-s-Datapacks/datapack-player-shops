@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "equipment": {
+          "mainhand": {
+            "items": "minecraft:player_head",
+            "predicates": {
+              "minecraft:custom_data": "{shopcase:1b}"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "equipment": {
+          "mainhand": {
+            "items": "minecraft:player_head",
+            "predicates": {
+              "minecraft:custom_data": "{shopcase:1}"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
