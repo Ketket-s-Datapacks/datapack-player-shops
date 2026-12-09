@@ -1,50 +1,42 @@
 {
-    "type": "minecraft:crafting_shaped",
-    "pattern": [
-      "_",
-      "O"
-    ],
-    "key": {
-      "_": [
-        "minecraft:emerald"
-      ],
-      "O": [
-        "minecraft:chest"
-      ]
-    },
-    "result": {
-      "id": "minecraft:item_frame",
-      "components": {
-        "minecraft:item_model": "minecraft:player_head",
-        "minecraft:entity_data": {
-          "id": "minecraft:item_frame",
-          "Tags": [
-            "ps.frame_pending"
-          ]
-        },
-        "minecraft:profile": {
-          "id": [
-            1431137794,
-            275073127,
-            -2022788867,
-            -1955600531
-          ],
-          "properties": [
-            {
-              "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRjMzZjOWNiNTBhNTI3YWE1NTYwN2EwZGY3MTg1YWQyMGFhYmFhOTAzZThkOWFiZmM3ODI2MDcwNTU0MGRlZiJ9fX0="
-            }
-          ]
-        },
-        "minecraft:custom_name": {
-          "text": "Shopcase",
-          "color": "yellow",
-          "bold": false,
-          "italic": false
-        },
-        "minecraft:custom_data": "{shopcase:1b,playershop:1b}"
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "minecraft:item_frame",
+    "components": {
+      "minecraft:item_model": "minecraft:player_head",
+      "minecraft:entity_data": {
+        "id": "minecraft:item_frame",
+        "Tags": [
+          "ps.frame_pending"
+        ]
       },
-      "count": 1
+      "minecraft:profile": {
+        "id": [
+          1431137794,
+          275073127,
+          -2022788867,
+          -1955600531
+        ],
+        "properties": [
+          {
+            "name": "textures",
+            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWRjMzZjOWNiNTBhNTI3YWE1NTYwN2EwZGY3MTg1YWQyMGFhYmFhOTAzZThkOWFiZmM3ODI2MDcwNTU0MGRlZiJ9fX0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "text": "Shopcase",
+        "color": "yellow",
+        "bold": false,
+        "italic": false
+      },
+      "minecraft:custom_data": "{shopcase:1b,playershop:1b}"
     },
-    "show_notification": false
-  }
+    "count": 1
+  },
+  "show_notification": false,
+  "ingredients": [
+    "minecraft:emerald",
+    "minecraft:chest"
+  ]
+}
