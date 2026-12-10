@@ -1,6 +1,5 @@
-tellraw @a ["","[",{"text":"Player Shops v4.9","color":"gold"},"] ",{"text":"Datapack has been reloaded. Check if there is a new version available. ","color":"green"},{"text":"Modrinth","underlined":true,"color":"white",click_event:{"action":"open_url","url":"https://modrinth.com/datapack/ketkets-player-shops"}}]
+tellraw @a ["","[",{"text":"Player Shops v4.10","color":"gold"},"] ",{"text":"Datapack has been reloaded. Check if there is a new version available. ","color":"green"},{"text":"Modrinth","underlined":true,"color":"white",click_event:{"action":"open_url","url":"https://modrinth.com/datapack/ketkets-player-shops"}}]
 
-scoreboard objectives add ket.place trigger
 scoreboard objectives add ket.bool dummy
 
 scoreboard objectives add totalearn dummy
@@ -45,3 +44,7 @@ data modify storage productfaceholder Product set value [{}]
 data modify storage productfaceholder Producttag set value [{}]
 
 scoreboard objectives add ps.frame_place dummy
+
+function ketket_placement:cleanup_detectors
+
+scoreboard objectives add ps.convert trigger

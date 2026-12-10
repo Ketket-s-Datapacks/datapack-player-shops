@@ -29,3 +29,5 @@ scoreboard objectives remove Sneaking_ps
 scoreboard objectives remove math.division
 
 tellraw @a ["","[",{"text":"Player Shop","color":"red"},"]"," Ketket's Player Shops succesfully uninstalled. You can disable it."]
+
+scoreboard objectives remove ps.convert
