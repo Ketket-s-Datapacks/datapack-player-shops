@@ -1,0 +1,32 @@
+name: Datapack verification
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate tracked datapack JSON
+        shell: python
+        run: |
+          import json
+          import subprocess
+          from pathlib import Path
+
+          tracked = subprocess.check_output(
+              ["git", "ls-files", "-z", "--", "data", "pack.mcmeta"]
+          ).decode("utf-8").split("\0")
+          assert "pack.mcmeta" in tracked
+          assert any(name.startswith("data/") for name in tracked)
+          for name in tracked:
+              if name == "pack.mcmeta" or name.endswith(".json"):
+                  entry = Path(name)
+                  assert entry.is_file() and not entry.is_symlink()
+                  json.loads(entry.read_text(encoding="utf-8-sig"))
